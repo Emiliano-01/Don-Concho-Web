@@ -1,0 +1,2050 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Don Concho Pan Casero | Pan Casero en Gómez Palacio, Durango</title>
+    <meta
+      name="description"
+      content="Don Concho Pan Casero – La panadería artesanal más querida de Gómez Palacio. Pan dulce y recién horneado"
+    />
+    <meta
+      name="keywords"
+      content="panadería artesanal Gómez Palacio, pan casero Durango, conchas, pan dulce, Don Concho"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --cafe-oscuro: #2c1a0e;
+        --cafe-medio: #5c3317;
+        --cafe-claro: #8b5e3c;
+        --dorado: #c8972a;
+        --dorado-claro: #e8b84b;
+        --dorado-brillante: #f5d078;
+        --beige: #f2e6d4;
+        --crema: #fbf5ec;
+        --crema-oscura: #edd9b8;
+        --blanco-calido: #fefaf4;
+        --texto-oscuro: #1a0f07;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+      }
+
+      body {
+        background: var(--cafe-oscuro);
+        color: var(--crema);
+        font-family: "Cormorant Garamond", serif;
+        overflow-x: hidden;
+        cursor: none;
+      }
+
+      /* Custom cursor */
+      .cursor {
+        width: 12px;
+        height: 12px;
+        background: var(--dorado);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition:
+          transform 0.1s ease,
+          width 0.3s ease,
+          height 0.3s ease,
+          background 0.3s ease;
+        mix-blend-mode: normal;
+      }
+      .cursor-ring {
+        width: 36px;
+        height: 36px;
+        border: 1.5px solid var(--dorado);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9998;
+        transform: translate(-50%, -50%);
+        transition:
+          transform 0.18s ease,
+          width 0.3s ease,
+          height 0.3s ease,
+          opacity 0.3s ease;
+        opacity: 0.6;
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--cafe-oscuro);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--dorado);
+        border-radius: 10px;
+      }
+
+      /* ═══════════════ NAV ═══════════════ */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        padding: 0 6vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;
+        transition:
+          background 0.5s ease,
+          backdrop-filter 0.5s ease,
+          box-shadow 0.5s ease;
+      }
+      nav.scrolled {
+        background: rgba(44, 26, 14, 0.92);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        box-shadow: 0 1px 0 rgba(200, 151, 42, 0.2);
+      }
+      .nav-logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--dorado-claro);
+        letter-spacing: 0.04em;
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+      .nav-logo span {
+        font-size: 0.6rem;
+        font-family: "Josefin Sans", sans-serif;
+        font-weight: 300;
+        letter-spacing: 0.25em;
+        color: var(--crema-oscura);
+        text-transform: uppercase;
+      }
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+      }
+      .nav-links a {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.7rem;
+        font-weight: 400;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--crema-oscura);
+        text-decoration: none;
+        position: relative;
+        transition: color 0.3s;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--dorado);
+        transition: width 0.35s ease;
+      }
+      .nav-links a:hover {
+        color: var(--dorado-claro);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-cta {
+        background: transparent;
+        border: 1px solid var(--dorado);
+        color: var(--dorado-claro) !important;
+        padding: 8px 22px;
+        border-radius: 2px;
+        font-family: "Josefin Sans", sans-serif !important;
+        font-size: 0.65rem !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.2em !important;
+        transition:
+          background 0.3s ease,
+          color 0.3s ease !important;
+      }
+      .nav-cta:hover {
+        background: var(--dorado) !important;
+        color: var(--cafe-oscuro) !important;
+      }
+      .nav-cta::after {
+        display: none !important;
+      }
+
+      /* ═══════════════ HERO ═══════════════ */
+      #hero {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        position: relative;
+        overflow: hidden;
+        background: var(--cafe-oscuro);
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 80% 60% at 60% 40%,
+            rgba(200, 151, 42, 0.12) 0%,
+            transparent 65%
+          ),
+          radial-gradient(
+            ellipse 50% 80% at 10% 80%,
+            rgba(92, 51, 23, 0.6) 0%,
+            transparent 60%
+          ),
+          linear-gradient(
+            175deg,
+            #1a0f07 0%,
+            #2c1a0e 35%,
+            #3d200f 70%,
+            #1a0f07 100%
+          );
+        z-index: 0;
+      }
+
+      /* Grain texture overlay */
+      .hero-bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        opacity: 0.4;
+        z-index: 1;
+      }
+
+      /* Decorative rings */
+      .hero-ring {
+        position: absolute;
+        border-radius: 50%;
+        border: 1px solid rgba(200, 151, 42, 0.15);
+        pointer-events: none;
+        z-index: 1;
+        animation: ringPulse 6s ease-in-out infinite;
+      }
+      .hero-ring:nth-child(1) {
+        width: 500px;
+        height: 500px;
+        top: -80px;
+        right: -100px;
+        animation-delay: 0s;
+      }
+      .hero-ring:nth-child(2) {
+        width: 700px;
+        height: 700px;
+        top: -180px;
+        right: -200px;
+        animation-delay: 1.5s;
+        border-color: rgba(200, 151, 42, 0.08);
+      }
+      .hero-ring:nth-child(3) {
+        width: 300px;
+        height: 300px;
+        bottom: 5%;
+        left: -80px;
+        animation-delay: 3s;
+        border-color: rgba(200, 151, 42, 0.1);
+      }
+
+      @keyframes ringPulse {
+        0%,
+        100% {
+          opacity: 0.5;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.02);
+        }
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 0 6vw;
+        max-width: 900px;
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.65rem;
+        font-weight: 300;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: var(--dorado);
+        margin-bottom: 2rem;
+        opacity: 0;
+        animation: fadeUp 1s 0.3s forwards;
+      }
+      .hero-badge::before,
+      .hero-badge::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 1px;
+        background: var(--dorado);
+        opacity: 0.6;
+      }
+
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3.5rem, 9vw, 8rem);
+        font-weight: 900;
+        line-height: 0.9;
+        color: var(--crema);
+        margin-bottom: 0.15em;
+        opacity: 0;
+        animation: fadeUp 1.1s 0.5s forwards;
+      }
+      .hero-title em {
+        font-style: italic;
+        color: var(--dorado-claro);
+        display: block;
+      }
+      .hero-title .serif-accent {
+        font-size: 0.5em;
+        font-weight: 400;
+        font-style: italic;
+        display: block;
+        color: var(--crema-oscura);
+        letter-spacing: 0.05em;
+        margin-top: 0.3em;
+      }
+
+      .hero-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin: 2rem auto;
+        opacity: 0;
+        animation: fadeUp 1.1s 0.7s forwards;
+      }
+      .hero-divider span {
+        font-size: 1.2rem;
+        color: var(--dorado);
+      }
+      .hero-divider::before,
+      .hero-divider::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--dorado),
+          transparent
+        );
+      }
+
+      .hero-sub {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.3rem;
+        font-style: italic;
+        font-weight: 300;
+        color: var(--crema-oscura);
+        max-width: 520px;
+        margin: 0 auto 3rem;
+        line-height: 1.7;
+        opacity: 0;
+        animation: fadeUp 1.1s 0.9s forwards;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+        opacity: 0;
+        animation: fadeUp 1.1s 1.1s forwards;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--dorado), var(--dorado-claro));
+        color: var(--cafe-oscuro);
+        border: none;
+        padding: 15px 40px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        cursor: none;
+        text-decoration: none;
+        border-radius: 2px;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease,
+          filter 0.3s ease;
+        box-shadow: 0 8px 30px rgba(200, 151, 42, 0.3);
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 40px rgba(200, 151, 42, 0.45);
+        filter: brightness(1.08);
+      }
+      .btn-secondary {
+        background: transparent;
+        color: var(--crema);
+        border: 1px solid rgba(242, 230, 212, 0.4);
+        padding: 15px 40px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 400;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        cursor: none;
+        text-decoration: none;
+        border-radius: 2px;
+        transition:
+          border-color 0.3s,
+          background 0.3s,
+          color 0.3s;
+      }
+      .btn-secondary:hover {
+        border-color: var(--dorado);
+        background: rgba(200, 151, 42, 0.08);
+        color: var(--dorado-claro);
+      }
+      .btn-call {
+        background: transparent;
+        color: var(--dorado-claro);
+        border: 1px solid var(--dorado);
+        padding: 15px 32px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 400;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        cursor: none;
+        text-decoration: none;
+        border-radius: 2px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: background 0.3s ease;
+      }
+      .btn-call:hover {
+        background: rgba(200, 151, 42, 0.12);
+      }
+
+      .hero-scroll {
+        position: absolute;
+        bottom: 2.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.55rem;
+        font-weight: 300;
+        letter-spacing: 0.3em;
+        color: rgba(242, 230, 212, 0.5);
+        text-transform: uppercase;
+        animation: scrollBounce 2s ease-in-out infinite;
+        opacity: 0;
+        animation:
+          fadeIn 1s 1.8s forwards,
+          scrollBounce 2.5s 2.8s ease-in-out infinite;
+      }
+      .scroll-line {
+        width: 1px;
+        height: 50px;
+        background: linear-gradient(to bottom, var(--dorado), transparent);
+      }
+
+      /* ═══════════════ SECTIONS ═══════════════ */
+      section {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .section-intro {
+        padding: 7rem 6vw;
+        background: var(--cafe-oscuro);
+      }
+      .section-intro-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 6rem;
+        align-items: center;
+      }
+      .section-label {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.62rem;
+        font-weight: 400;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: var(--dorado);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 1.5rem;
+      }
+      .section-label::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--dorado);
+      }
+      .section-heading {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.2rem, 4.5vw, 4rem);
+        font-weight: 700;
+        line-height: 1.1;
+        color: var(--crema);
+        margin-bottom: 2rem;
+      }
+      .section-heading em {
+        font-style: italic;
+        color: var(--dorado-claro);
+      }
+      .section-body {
+        font-size: 1.2rem;
+        line-height: 1.85;
+        color: rgba(242, 230, 212, 0.8);
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+      }
+
+      /* Story visual side */
+      .story-visual {
+        position: relative;
+        aspect-ratio: 4/5;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .story-img-frame {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          160deg,
+          #3d220f 0%,
+          #5c3317 40%,
+          #8b5e3c 100%
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .story-img-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .bread-icon-large {
+        font-size: 8rem;
+        filter: sepia(0.3);
+        animation: floatBread 4s ease-in-out infinite;
+      }
+      @keyframes floatBread {
+        0%,
+        100% {
+          transform: translateY(0) rotate(-2deg);
+        }
+        50% {
+          transform: translateY(-12px) rotate(2deg);
+        }
+      }
+      .story-stat-card {
+        position: absolute;
+        background: rgba(44, 26, 14, 0.85);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(200, 151, 42, 0.3);
+        border-radius: 4px;
+        padding: 1.2rem 1.8rem;
+        text-align: center;
+      }
+      .story-stat-card:nth-child(2) {
+        bottom: -20px;
+        left: -30px;
+      }
+      .story-stat-card:nth-child(3) {
+        top: -20px;
+        right: -20px;
+      }
+      .stat-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2.4rem;
+        font-weight: 900;
+        color: var(--dorado-claro);
+        display: block;
+        line-height: 1;
+      }
+      .stat-label {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.6rem;
+        font-weight: 300;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--crema-oscura);
+        display: block;
+        margin-top: 4px;
+      }
+
+      /* Story pillars */
+      .story-pillars {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1px;
+        margin-top: 3rem;
+        border: 1px solid rgba(200, 151, 42, 0.15);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .pillar {
+        padding: 1.8rem 1.5rem;
+        background: rgba(255, 255, 255, 0.02);
+        border-bottom: 1px solid rgba(200, 151, 42, 0.1);
+        border-right: 1px solid rgba(200, 151, 42, 0.1);
+        transition: background 0.3s;
+      }
+      .pillar:hover {
+        background: rgba(200, 151, 42, 0.06);
+      }
+      .pillar-icon {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+
+      .pillar img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 12px;
+      }
+      .pillar h4 {
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--crema);
+        margin-bottom: 0.3rem;
+      }
+      .pillar p {
+        font-size: 0.85rem;
+        color: rgba(242, 230, 212, 0.6);
+        line-height: 1.6;
+      }
+
+      /* ═══════════════ PRODUCTS ═══════════════ */
+      #productos {
+        padding: 7rem 6vw;
+        background: linear-gradient(
+          180deg,
+          var(--cafe-oscuro) 0%,
+          #1f1008 50%,
+          var(--cafe-oscuro) 100%
+        );
+      }
+      #productos .inner {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .section-header {
+        text-align: center;
+        margin-bottom: 5rem;
+      }
+      .section-header .section-label {
+        justify-content: center;
+      }
+      .section-header .section-heading {
+        margin-bottom: 1rem;
+      }
+      .section-header .section-body {
+        max-width: 550px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5px;
+        border: 1.5px solid rgba(200, 151, 42, 0.2);
+        border-radius: 6px;
+        overflow: hidden;
+      }
+      .product-card {
+        background: rgba(255, 255, 255, 0.025);
+        padding: 3rem 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        transition: background 0.4s ease;
+        border-right: 1.5px solid rgba(200, 151, 42, 0.1);
+        cursor: none;
+      }
+      .product-card:last-child {
+        border-right: none;
+      }
+      .product-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          160deg,
+          rgba(200, 151, 42, 0.08),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .product-card:hover {
+        background: rgba(200, 151, 42, 0.06);
+      }
+      .product-card:hover::before {
+        opacity: 1;
+      }
+      .product-card:hover .product-icon {
+        transform: scale(1.15) rotate(-5deg);
+      }
+
+      .product-icon {
+        font-size: 4rem;
+        margin-bottom: 1.5rem;
+        transition: transform 0.4s ease;
+        display: block;
+      }
+      .product-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--crema);
+        margin-bottom: 0.6rem;
+      }
+      .product-desc {
+        font-size: 0.9rem;
+        color: rgba(242, 230, 212, 0.55);
+        line-height: 1.65;
+      }
+      .product-tag {
+        display: inline-block;
+        margin-top: 1.2rem;
+        padding: 4px 14px;
+        border: 1px solid rgba(200, 151, 42, 0.4);
+        border-radius: 20px;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.58rem;
+        font-weight: 400;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--dorado);
+      }
+
+      /* ═══════════════ HORARIO BANNER ═══════════════ */
+      .horario-banner {
+        background: linear-gradient(
+          135deg,
+          var(--dorado) 0%,
+          var(--dorado-brillante) 50%,
+          var(--dorado-claro) 100%
+        );
+        padding: 4rem 6vw;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .horario-banner::before {
+        content: "🍞";
+        position: absolute;
+        left: 10%;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 6rem;
+        opacity: 0.15;
+      }
+      .horario-banner::after {
+        content: "🥐";
+        position: absolute;
+        right: 8%;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 6rem;
+        opacity: 0.15;
+      }
+      .horario-inner {
+        position: relative;
+        z-index: 1;
+      }
+      .horario-label {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: var(--cafe-oscuro);
+        opacity: 0.75;
+        margin-bottom: 0.5rem;
+      }
+      .horario-time {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 900;
+        color: var(--cafe-oscuro);
+        line-height: 1;
+      }
+      .horario-sub {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.2rem;
+        font-style: italic;
+        color: var(--cafe-oscuro);
+        opacity: 0.75;
+        margin-top: 0.5rem;
+      }
+
+      /* ═══════════════ SUCURSALES ═══════════════ */
+      #sucursales {
+        padding: 7rem 6vw;
+        background: var(--cafe-oscuro);
+      }
+      #sucursales .inner {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .branches-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        margin-top: 4rem;
+      }
+      .branch-card {
+        border: 1px solid rgba(200, 151, 42, 0.2);
+        border-radius: 6px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.02);
+        transition:
+          transform 0.4s ease,
+          border-color 0.4s ease,
+          box-shadow 0.4s ease;
+      }
+      .branch-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(200, 151, 42, 0.5);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+      }
+      .branch-map {
+        height: 260px;
+        background: linear-gradient(160deg, #3d220f 0%, #2c1a0e 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .branch-map iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        filter: saturate(0.7) contrast(1.1);
+      }
+      .branch-tag {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        background: rgba(200, 151, 42, 0.9);
+        color: var(--cafe-oscuro);
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.6rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        padding: 5px 14px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+      }
+      .branch-info {
+        padding: 2rem 2.5rem;
+      }
+      .branch-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--crema);
+        margin-bottom: 1rem;
+      }
+      .branch-detail {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 0.75rem;
+      }
+      .branch-detail-icon {
+        font-size: 1rem;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .branch-detail-text {
+        font-size: 0.95rem;
+        color: rgba(242, 230, 212, 0.7);
+        line-height: 1.5;
+      }
+      .branch-detail-text strong {
+        color: var(--crema);
+        font-weight: 600;
+      }
+      .branch-actions {
+        display: flex;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .branch-btn {
+        flex: 1;
+        min-width: 120px;
+        padding: 10px 16px;
+        text-align: center;
+        text-decoration: none;
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.62rem;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        border-radius: 3px;
+        cursor: none;
+        transition: all 0.3s ease;
+      }
+      .branch-btn-primary {
+        background: linear-gradient(135deg, var(--dorado), var(--dorado-claro));
+        color: var(--cafe-oscuro);
+        border: none;
+      }
+      .branch-btn-primary:hover {
+        filter: brightness(1.1);
+        transform: translateY(-1px);
+      }
+      .branch-btn-secondary {
+        background: transparent;
+        color: var(--dorado-claro);
+        border: 1px solid rgba(200, 151, 42, 0.5);
+      }
+      .branch-btn-secondary:hover {
+        background: rgba(200, 151, 42, 0.1);
+      }
+
+      /* ═══════════════ TESTIMONIOS ═══════════════ */
+      #testimonios {
+        padding: 7rem 6vw;
+        background: linear-gradient(
+          180deg,
+          var(--cafe-oscuro),
+          #1a0f07 50%,
+          var(--cafe-oscuro)
+        );
+      }
+      #testimonios .inner {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 4rem;
+      }
+      .testimonial-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(200, 151, 42, 0.15);
+        border-radius: 6px;
+        padding: 2.5rem 2rem;
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 0.4s ease,
+          border-color 0.4s;
+      }
+      .testimonial-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(200, 151, 42, 0.35);
+      }
+      .testimonial-card::before {
+        content: '"';
+        position: absolute;
+        top: -10px;
+        left: 20px;
+        font-family: "Playfair Display", serif;
+        font-size: 9rem;
+        line-height: 1;
+        color: var(--dorado);
+        opacity: 0.12;
+        pointer-events: none;
+      }
+      .stars {
+        color: var(--dorado);
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+        margin-bottom: 1rem;
+      }
+      .testimonial-text {
+        font-size: 1.05rem;
+        font-style: italic;
+        color: rgba(242, 230, 212, 0.8);
+        line-height: 1.75;
+        margin-bottom: 1.5rem;
+      }
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .author-avatar {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--dorado), var(--cafe-medio));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+      }
+      .author-name {
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--crema);
+      }
+      .author-loc {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.6rem;
+        font-weight: 300;
+        letter-spacing: 0.1em;
+        color: var(--dorado);
+      }
+
+      /* ═══════════════ GALERÍA ═══════════════ */
+      #galeria {
+        padding: 7rem 6vw;
+        background: var(--cafe-oscuro);
+      }
+      #galeria .inner {
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+
+      .gallery-masonry {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: auto;
+        gap: 12px;
+        margin-top: 4rem;
+      }
+      .gallery-item {
+        border-radius: 4px;
+        overflow: hidden;
+        position: relative;
+        cursor: none;
+        aspect-ratio: 1;
+        background: linear-gradient(
+          135deg,
+          var(--cafe-medio),
+          var(--cafe-oscuro)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3.5rem;
+        transition: transform 0.4s ease;
+        border: 1px solid rgba(200, 151, 42, 0.1);
+      }
+      .gallery-item:nth-child(1) {
+        grid-column: span 2;
+        grid-row: span 2;
+        aspect-ratio: unset;
+        min-height: 320px;
+      }
+      .gallery-item:hover {
+        transform: scale(1.02);
+        border-color: rgba(200, 151, 42, 0.4);
+      }
+      .gallery-item::after {
+        content: attr(data-label);
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(44, 26, 14, 0.85),
+          transparent 50%
+        );
+        display: flex;
+        align-items: flex-end;
+        padding: 1.5rem;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--crema-oscura);
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .gallery-item:hover::after {
+        opacity: 1;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* ═══════════════ CTA FINAL ═══════════════ */
+      #cta-final {
+        padding: 8rem 6vw;
+        background: linear-gradient(
+          160deg,
+          #1a0f07 0%,
+          #2c1a0e 50%,
+          #3d220f 100%
+        );
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      #cta-final::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 70% 60% at 50% 50%,
+          rgba(200, 151, 42, 0.1),
+          transparent 70%
+        );
+      }
+      .cta-inner {
+        position: relative;
+        z-index: 1;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+      .cta-heading {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.4rem, 5vw, 4.5rem);
+        font-weight: 900;
+        line-height: 1.1;
+        color: var(--crema);
+        margin-bottom: 1.5rem;
+      }
+      .cta-heading em {
+        font-style: italic;
+        color: var(--dorado-claro);
+      }
+      .cta-sub {
+        font-size: 1.2rem;
+        font-style: italic;
+        color: rgba(242, 230, 212, 0.7);
+        margin-bottom: 3rem;
+        line-height: 1.7;
+      }
+      .cta-phone {
+        font-family: "Playfair Display", serif;
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: var(--dorado-claro);
+        display: block;
+        margin-bottom: 2.5rem;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .cta-phone:hover {
+        color: var(--dorado-brillante);
+      }
+
+      /* ═══════════════ FOOTER ═══════════════ */
+      footer {
+        background: #0f0804;
+        padding: 4rem 6vw 2.5rem;
+        border-top: 1px solid rgba(200, 151, 42, 0.15);
+      }
+      .footer-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 4rem;
+        margin-bottom: 3rem;
+      }
+      .footer-brand .brand-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-weight: 900;
+        color: var(--dorado-claro);
+        display: block;
+        margin-bottom: 0.2rem;
+      }
+      .footer-brand .brand-tagline {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: rgba(242, 230, 212, 0.4);
+        display: block;
+        margin-bottom: 1.5rem;
+      }
+      .footer-brand p {
+        font-size: 0.95rem;
+        color: rgba(242, 230, 212, 0.55);
+        line-height: 1.8;
+      }
+      .footer-col h5 {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.62rem;
+        font-weight: 600;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--dorado);
+        margin-bottom: 1.5rem;
+      }
+      .footer-col ul {
+        list-style: none;
+      }
+      .footer-col ul li {
+        margin-bottom: 0.75rem;
+      }
+      .footer-col ul li a,
+      .footer-col ul li span {
+        font-size: 0.9rem;
+        color: rgba(242, 230, 212, 0.55);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .footer-col ul li a:hover {
+        color: var(--dorado-claro);
+      }
+      .footer-bottom {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(200, 151, 42, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .footer-bottom p {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 0.62rem;
+        font-weight: 300;
+        letter-spacing: 0.12em;
+        color: rgba(242, 230, 212, 0.3);
+      }
+
+      /* ═══════════════ FLOATING BUTTON ═══════════════ */
+      .fab {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, var(--dorado), var(--dorado-claro));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        z-index: 500;
+        cursor: none;
+        text-decoration: none;
+        box-shadow: 0 8px 30px rgba(200, 151, 42, 0.4);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+        animation: fabIn 1s 2s backwards;
+      }
+      .fab:hover {
+        transform: scale(1.1) rotate(10deg);
+        box-shadow: 0 12px 40px rgba(200, 151, 42, 0.6);
+      }
+      @keyframes fabIn {
+        from {
+          opacity: 0;
+          transform: scale(0) rotate(-180deg);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1) rotate(0);
+        }
+      }
+
+      /* ═══════════════ ANIMATIONS ═══════════════ */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 0.7;
+        }
+      }
+      @keyframes scrollBounce {
+        0%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        50% {
+          transform: translateX(-50%) translateY(8px);
+        }
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .reveal-left {
+        opacity: 0;
+        transform: translateX(-50px);
+        transition:
+          opacity 0.9s ease,
+          transform 0.9s ease;
+      }
+      .reveal-left.visible {
+        opacity: 1;
+        transform: translateX(0);
+      }
+      .reveal-right {
+        opacity: 0;
+        transform: translateX(50px);
+        transition:
+          opacity 0.9s ease,
+          transform 0.9s ease;
+      }
+      .reveal-right.visible {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      .feature-card img {
+        width: 100%;
+        height: 220px; /* altura fija */
+        object-fit: cover; /* recorta sin deformar */
+        display: block;
+      }
+
+      /* ═══════════════ RESPONSIVE ═══════════════ */
+      @media (max-width: 1024px) {
+        .products-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .testimonials-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gallery-masonry {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .gallery-item:nth-child(1) {
+          grid-column: span 2;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .section-intro-inner {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+        .story-visual {
+          max-width: 500px;
+          margin: 0 auto;
+        }
+      }
+      @media (max-width: 768px) {
+        nav {
+          padding: 0 5vw;
+        }
+        .nav-links {
+          display: none;
+        }
+        .hero-title {
+          font-size: clamp(3rem, 12vw, 5rem);
+        }
+        .hero-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+        .branches-grid {
+          grid-template-columns: 1fr;
+        }
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
+        .products-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gallery-masonry {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gallery-item:nth-child(1) {
+          grid-column: span 2;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .story-pillars {
+          grid-template-columns: 1fr;
+        }
+        body {
+          cursor: auto;
+        }
+        .cursor,
+        .cursor-ring {
+          display: none;
+        }
+      }
+      @media (max-width: 480px) {
+        .products-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .gallery-masonry {
+          grid-template-columns: 1fr 1fr;
+        }
+        .gallery-item:nth-child(1) {
+          grid-column: span 2;
+          min-height: 200px;
+        }
+        .section-intro,
+        #productos,
+        #sucursales,
+        #testimonios,
+        #galeria,
+        #cta-final {
+          padding: 5rem 5vw;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a class="nav-logo" href="#">
+        Don Concho
+        <span>Pan Casero Artesanal</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#sucursales">Sucursales</a></li>
+        <li><a href="#testimonios">Opiniones</a></li>
+        <li>
+          <a
+            href="https://wa.me/528713772839?text=Hola,%20me%20interesa%20información%20sobre%20sus%20productos."
+            target="_blank"
+          >
+            WhatsApp
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg">
+        <div class="hero-ring"></div>
+        <div class="hero-ring"></div>
+        <div class="hero-ring"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          🌟 Gómez Palacio, Durango · Desde el corazón
+        </div>
+        <h1 class="hero-title">
+          Don Concho
+          <em>Pan Casero</em>
+          <span class="serif-accent"
+            >Tradición, sabor y calidez en cada pieza horneada</span
+          >
+        </h1>
+        <div class="hero-divider"><span>✦</span></div>
+        <p class="hero-sub">
+          Pan artesanal recién horneado cada noche. Dos sucursales en Gómez
+          Palacio listas para endulzar tu hogar desde las 6 PM.
+        </p>
+        <div class="hero-buttons">
+          <a href="#sucursales" class="btn-primary">Ver sucursales</a>
+          <a
+            href="https://wa.me/528713772839?text=Hola,%20me%20interesa%20información%20sobre%20sus%20productos."
+            target="_blank"
+            class="btn-call"
+          >
+            💬 WhatsApp
+          </a>
+          <a href="#productos" class="btn-secondary">Nuestro pan</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Descubrir</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="section-intro" id="historia">
+      <div class="section-intro-inner">
+        <div class="reveal-left">
+          <div class="section-label">Nuestra Historia</div>
+          <h2 class="section-heading">
+            Pan hecho con <em>alma</em> y tradición
+          </h2>
+          <p class="section-body">
+            Don Concho nació del amor por el pan bien hecho. Cada pieza que sale
+            de nuestros hornos lleva el calor de una receta casera, la
+            dedicación de manos artesanas y el sabor que generaciones de
+            familias en Gómez Palacio reconocen como propio.
+          </p>
+          <p class="section-body">
+            Hoy contamos con dos sucursales que abren cada tarde, listas para
+            llevar a tu mesa el aroma incomparable del pan recién horneado.
+          </p>
+          <div class="story-pillars">
+            <div class="pillar">
+              <img src="/images/don concho 2.jpeg" alt="Panadería Don Concho" />
+              <h4>Recetas Caseras</h4>
+              <p>Fórmulas tradicionales transmitidas con cariño y precisión.</p>
+            </div>
+            <div class="pillar">
+              <img src="/images/don concho 4.jpeg" alt="Panadería Don Concho" />
+              <h4>Horneado Diario</h4>
+              <p>Pan fresco cada noche, sin excepción ni compromiso.</p>
+            </div>
+            <div class="pillar">
+              <img src="/images/don concho 5.jpeg" alt="Panadería Don Concho" />
+              <h4>Ingredientes Seleccionados</h4>
+              <p>Calidad artesanal desde la harina hasta el sabor final.</p>
+            </div>
+            <div class="pillar">
+              <img src="/images/don concho 3.jpeg" alt="Panadería Don Concho" />
+              <h4>Raíces Locales</h4>
+              <p>Orgullo de Gómez Palacio, querido por la comunidad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="story-visual">
+            <div class="story-img-frame">
+              <img src="/images/don concho 6.jpeg" alt="Panadería Don Concho" />
+            </div>
+            <div class="story-stat-card">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Sucursales</span>
+            </div>
+            <div class="story-stat-card">
+              <span class="stat-num">6 PM</span>
+              <span class="stat-label">Pan Fresco</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+      <div class="inner">
+        <div class="section-header reveal">
+          <div class="section-label">Especialidades</div>
+          <h2 class="section-heading">Nuestro <em>Pan de Siempre</em></h2>
+          <p class="section-body">
+            Cada pieza es un abrazo de sabor. Elaborado con las mejores recetas
+            caseras y horneado cada tarde para ti.
+          </p>
+        </div>
+        <div class="products-grid reveal">
+          <div class="feature-card">
+            <img src="/images/don concho 7.jpeg" alt="Panadería Don Concho" />
+            <div class="product-name">Conchas</div>
+            <p class="product-desc">
+              Las favoritas de todos. Esponjosas, dulces y con esa costra única
+              que solo Don Concho sabe hacer.
+            </p>
+            <span class="product-tag">Clásico Premium</span>
+          </div>
+          <div class="feature-card">
+            <img src="/images/don concho 8.jpeg" alt="Panadería Don Concho" />
+            <div class="product-name">Pan Dulce</div>
+            <p class="product-desc">
+              Una selección tradicional que endulza cada tarde. Variedad,
+              textura y sabor en cada pieza artesanal.
+            </p>
+            <span class="product-tag">Tradición</span>
+          </div>
+          <div class="feature-card">
+            <img src="/images/don concho 9.jpeg" alt="Panadería Don Concho" />
+            <div class="product-name">Pan Casero</div>
+            <p class="product-desc">
+              Recetas heredadas de generación en generación. Pan con carácter,
+              hecho con amor desde el primer amasado.
+            </p>
+            <span class="product-tag">Artesanal</span>
+          </div>
+          <div class="feature-card">
+            <img src="/images/don concho 8.jpeg" alt="Panadería Don Concho" />
+            <div class="product-name">Recién Horneado</div>
+            <p class="product-desc">
+              Listo cada noche desde las 6 PM. El aroma y la frescura que solo
+              el horno artesanal puede dar.
+            </p>
+            <span class="product-tag">Fresco Diario</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIO BANNER -->
+    <div class="horario-banner reveal">
+      <div class="horario-inner">
+        <div class="horario-label">Abrimos todos los días</div>
+        <div class="horario-time">6:00 PM</div>
+        <div class="horario-sub">
+          Pan recién salido del horno, listo para llevar a tu mesa
+        </div>
+      </div>
+    </div>
+
+    <!-- SUCURSALES -->
+    <section id="sucursales">
+      <div class="inner">
+        <div class="section-header reveal">
+          <div class="section-label">Dónde Encontrarnos</div>
+          <h2 class="section-heading">Nuestras <em>Sucursales</em></h2>
+          <p class="section-body">
+            Dos puntos estratégicos en Gómez Palacio para que el mejor pan
+            casero siempre esté cerca de ti.
+          </p>
+        </div>
+        <div class="branches-grid">
+          <!-- Sucursal 1 -->
+          <div class="branch-card reveal">
+            <div class="branch-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57570.601611736914!2d-103.58617494179686!3d25.599512600000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x868fd75d6bf55a05%3A0xe70789c3c7e955d8!2sDon%20Concho%20Pan%20Casero!5e0!3m2!1ses!2smx!4v1780369161883!5m2!1ses!2smx"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Sucursal Villas Las Noas"
+              ></iframe>
+              <span class="branch-tag">Sucursal Principal</span>
+            </div>
+            <div class="branch-info">
+              <div class="branch-name">San David · Villas Las Noas</div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">📍</span>
+                <span class="branch-detail-text"
+                  ><strong>Villas Las Noas 238</strong><br />Gómez Palacio,
+                  Durango</span
+                >
+              </div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">🕕</span>
+                <span class="branch-detail-text"
+                  ><strong>Abierto desde las 6:00 PM</strong><br />Pan fresco
+                  cada noche</span
+                >
+              </div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">📞</span>
+                <span class="branch-detail-text"
+                  ><strong>871 377 2839</strong></span
+                >
+              </div>
+              <div class="branch-actions">
+                <a
+                  href="https://maps.google.com/?q=Villas+Las+Noas+238,+Gomez+Palacio,+Durango"
+                  target="_blank"
+                  class="branch-btn branch-btn-primary"
+                  >Cómo llegar</a
+                >
+                <a href="tel:8713772839" class="branch-btn branch-btn-secondary"
+                  >Llamar</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Sucursal 2 -->
+          <div class="branch-card reveal" style="transition-delay: 0.2s">
+            <div class="branch-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5244.637672778733!2d-103.4986690780817!3d25.585452837396403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x868fd9ca31b3aa6f%3A0xb5aa9582bb1bf544!2sDon%20concho%20pan%20casero!5e0!3m2!1ses!2smx!4v1780369367199!5m2!1ses!2smx"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Sucursal Filadelfia"
+              ></iframe>
+              <span class="branch-tag">Sucursal Filadelfia</span>
+            </div>
+            <div class="branch-info">
+              <div class="branch-name">Colonia Filadelfia</div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">📍</span>
+                <span class="branch-detail-text"
+                  ><strong>Av. Ingenieros 1039</strong><br />Col. Filadelfia,
+                  Gómez Palacio, Durango</span
+                >
+              </div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">🕕</span>
+                <span class="branch-detail-text"
+                  ><strong>Abierto desde las 6:00 PM</strong><br />Pan fresco
+                  cada noche</span
+                >
+              </div>
+              <div class="branch-detail">
+                <span class="branch-detail-icon">📞</span>
+                <span class="branch-detail-text"
+                  ><strong>871 377 2839</strong></span
+                >
+              </div>
+              <div class="branch-actions">
+                <a
+                  href="https://maps.google.com/?q=Av+Ingenieros+1039+Col+Filadelfia+Gomez+Palacio+Durango"
+                  target="_blank"
+                  class="branch-btn branch-btn-primary"
+                  >Cómo llegar</a
+                >
+                <a href="tel:8713772839" class="branch-btn branch-btn-secondary"
+                  >Llamar</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios">
+      <div class="inner">
+        <div class="section-header reveal">
+          <div class="section-label">Lo Que Dicen</div>
+          <h2 class="section-heading">Voces de <em>nuestra comunidad</em></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Las conchas de Don Concho son simplemente las mejores de toda
+              Gómez Palacio. Esponjosas, dulces y siempre frescas. ¡No cambio
+              nada!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">👩</div>
+              <div>
+                <div class="author-name">María González</div>
+                <div class="author-loc">Villas Las Noas</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal" style="transition-delay: 0.1s">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Desde que descubrí Don Concho no voy a otra panadería. El pan
+              casero es una delicia y el servicio siempre es muy amable y
+              rápido."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">👨</div>
+              <div>
+                <div class="author-name">Roberto Herrera</div>
+                <div class="author-loc">Col. Filadelfia</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal" style="transition-delay: 0.2s">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              "El olor del pan recién horneado me transporta a casa de mi
+              abuela. Don Concho tiene esa magia única que solo el pan de verdad
+              tiene. ¡Gracias!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">👩</div>
+              <div>
+                <div class="author-name">Lupita Mendoza</div>
+                <div class="author-loc">Gómez Palacio</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria">
+      <div class="inner">
+        <div class="section-header reveal">
+          <div class="section-label">Galería</div>
+          <h2 class="section-heading">Pan con <em>corazón</em></h2>
+        </div>
+        <div class="gallery-masonry reveal">
+          <div
+            class="gallery-item"
+            data-label="Pan recién horneado"
+            style="
+              background: linear-gradient(160deg, #5c3317, #8b5e3c, #c8972a22);
+            "
+          >
+            <img src="/images/don concho 7.jpeg" alt="Panadería Don Concho" />
+          </div>
+          <div
+            class="gallery-item"
+            data-label="Conchas esponjosas"
+            style="
+              background: linear-gradient(160deg, #5c3317, #8b5e3c, #c8972a22);
+            "
+          >
+            <img src="/images/don concho 2.jpeg" alt="Panadería Don Concho" />
+          </div>
+          <div
+            class="gallery-item"
+            data-label="Pan dulce surtido"
+            style="
+              background: linear-gradient(160deg, #5c3317, #8b5e3c, #c8972a22);
+            "
+          >
+            <img src="/images/don concho 8.jpeg" alt="Panadería Don Concho" />
+          </div>
+          <div
+            class="gallery-item"
+            data-label="El Mejor Sabor"
+            style="background: linear-gradient(160deg, #3d1f0a, #5c3317)"
+          >
+            <img src="/images/don concho 9.jpeg" alt="Panadería Don Concho" />
+          </div>
+          <div
+            class="gallery-item"
+            data-label="Exhibidor de pan"
+            style="background: linear-gradient(160deg, #3d1f0a, #5c3317)"
+          >
+            <img src="/images/don concho 1.jpeg" alt="Panadería Don Concho" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="cta-final">
+      <div class="cta-inner reveal">
+        <div
+          class="section-label"
+          style="justify-content: center; margin-bottom: 1.5rem"
+        >
+          Don Concho Pan Casero
+        </div>
+        <h2 class="cta-heading">
+          Encuentra tu sucursal<br />más cercana y disfruta<br />el
+          <em>auténtico pan casero</em>
+        </h2>
+        <p class="cta-sub">
+          Dos sucursales en Gómez Palacio, abiertas desde las 6 PM con el mejor
+          pan artesanal recién horneado para tu familia.
+        </p>
+        <a href="tel:8713772839" class="cta-phone">871 377 2839</a>
+        <div class="hero-buttons" style="justify-content: center">
+          <a href="#sucursales" class="btn-primary">Ver sucursales</a>
+          <a href="tel:8713772839" class="btn-call">📞 Llamar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">Don Concho</span>
+          <span class="brand-tagline"
+            >Pan Casero Artesanal · Gómez Palacio</span
+          >
+          <p>
+            Pan artesanal con tradición y sabor casero. Dos sucursales en Gómez
+            Palacio, Durango, abiertas cada noche desde las 6 PM con lo mejor
+            del horno directo a tu mesa.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Sucursales</h5>
+          <ul>
+            <li><span>📍 Villas Las Noas 238</span></li>
+            <li><span>San David, Gómez Palacio</span></li>
+            <li style="height: 12px"></li>
+            <li><span>📍 Av. Ingenieros 1039</span></li>
+            <li><span>Col. Filadelfia, Gómez Palacio</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contacto</h5>
+          <ul>
+            <li><a href="tel:8713772839">📞 871 377 2839</a></li>
+            <li><span>🕕 Abre a las 6:00 PM</span></li>
+            <li><span>📍 Gómez Palacio, Durango</span></li>
+            <li style="height: 8px"></li>
+            <li><a href="#productos">🍞 Ver productos</a></li>
+            <li><a href="#sucursales">🗺️ Cómo llegar</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2024 Don Concho Pan Casero · Gómez Palacio, Durango · Todos los
+          derechos reservados · Web Designer Emiliano Partida Garcia 8711054132
+        </p>
+        <p>Hecho con 🍞 y tradición en el corazón de Durango</p>
+      </div>
+    </footer>
+
+    <!-- FLOATING CALL BUTTON -->
+    <a
+      href="https://wa.me/528713772839?text=Hola,%20quiero%20hacer%20un%20pedido."
+      target="_blank"
+      class="fab"
+      title="WhatsApp Don Concho"
+    >
+      💬
+    </a>
+
+    <script>
+      // Custom cursor
+      const cursor = document.getElementById("cursor");
+      const cursorRing = document.getElementById("cursorRing");
+      let mouseX = 0,
+        mouseY = 0;
+      let ringX = 0,
+        ringY = 0;
+
+      document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursor.style.left = mouseX + "px";
+        cursor.style.top = mouseY + "px";
+      });
+
+      function animateRing() {
+        ringX += (mouseX - ringX) * 0.12;
+        ringY += (mouseY - ringY) * 0.12;
+        cursorRing.style.left = ringX + "px";
+        cursorRing.style.top = ringY + "px";
+        requestAnimationFrame(animateRing);
+      }
+      animateRing();
+
+      document
+        .querySelectorAll(
+          "a, button, .product-card, .branch-card, .testimonial-card, .gallery-item",
+        )
+        .forEach((el) => {
+          el.addEventListener("mouseenter", () => {
+            cursor.style.width = "20px";
+            cursor.style.height = "20px";
+            cursor.style.background = "var(--dorado-brillante)";
+            cursorRing.style.width = "50px";
+            cursorRing.style.height = "50px";
+            cursorRing.style.opacity = "1";
+          });
+          el.addEventListener("mouseleave", () => {
+            cursor.style.width = "12px";
+            cursor.style.height = "12px";
+            cursor.style.background = "var(--dorado)";
+            cursorRing.style.width = "36px";
+            cursorRing.style.height = "36px";
+            cursorRing.style.opacity = "0.6";
+          });
+        });
+
+      // Navbar scroll
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // Scroll reveal
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+
+      document
+        .querySelectorAll(".reveal, .reveal-left, .reveal-right")
+        .forEach((el) => observer.observe(el));
+
+      // Parallax on hero decorative rings
+      window.addEventListener("scroll", () => {
+        const scrollY = window.scrollY;
+        const rings = document.querySelectorAll(".hero-ring");
+        rings.forEach((ring, i) => {
+          ring.style.transform = `translateY(${scrollY * (0.08 + i * 0.04)}px)`;
+        });
+      });
+    </script>
+  </body>
+</html>
